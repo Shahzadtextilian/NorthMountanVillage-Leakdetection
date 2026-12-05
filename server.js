@@ -63,6 +63,7 @@ const DIRECTORY_ROUTES = new Set([
   '/leak-detection-north-mountain-village-phoenix-az',
   '/slab-leak-warning-signs-phoenix',
   '/blog/complete-leak-detection-guide',
+  '/blog/leak-detection-cost-phoenix',
   '/blog/underground-water-line-leak-detection',
   '/blog/how-to-detect-hidden-water-leak',
   '/blog/how-to-detect-slab-leak',
@@ -77,6 +78,9 @@ function resolveCanonicalPath(pathname) {
     return '/areas/';
   }
   // Legacy aliases
+  if (pathname === '/privacy' || pathname === '/privacy/') {
+    return '/privacy-policy/';
+  }
   if (pathname === '/gas-leak' || pathname === '/gas-leak/') {
     return '/gas-leak-detection/';
   }
