@@ -145,7 +145,8 @@ app.get('/404.html', (req, res) => {
 // Serve static assets and html files
 app.use(express.static(__dirname, {
   extensions: ['html'],
-  index: 'index.html'
+  index: 'index.html',
+  redirect: false
 }));
 
 // Fallback to 404.html for unmatched routes
