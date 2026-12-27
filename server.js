@@ -69,7 +69,8 @@ const DIRECTORY_ROUTES = new Set([
   '/blog/how-to-detect-slab-leak',
   '/blog/gas-leak-detection-emergency-guide',
   '/blog/modern-leak-detect-methods',
-  '/blog/pipe-leak-repair-options-costs'
+  '/blog/pipe-leak-repair-options-costs',
+  '/blog/pinhole-copper-pipe-leaks-phoenix'
 ]);
 
 function resolveCanonicalPath(pathname) {
